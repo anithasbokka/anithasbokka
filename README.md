@@ -13,6 +13,7 @@ My client and employer work lives in private repositories. The projects here are
 | Project | What it shows |
 | --- | --- |
 | [care-assistant-rag-evals](https://github.com/anithasbokka/care-assistant-rag-evals) | A care-policy RAG assistant with citations, and an eval suite that gates every release in CI |
+| [telecom-lakehouse-pipeline](https://github.com/anithasbokka/telecom-lakehouse-pipeline) | A medallion PySpark pipeline with an SCD2 dimension, quarantine, quality checks and reconciliation, tested on Parquet and Delta |
 
 ## Contact
 
