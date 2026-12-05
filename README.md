@@ -1,16 +1,19 @@
-## Hi there 👋
+# Anitha S Bokka
 
-<!--
-**anithasbokka/anithasbokka** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Forward Deployed Engineer. I take GenAI and data systems from discovery workshop to production, mostly in telecom and banking.
 
-Here are some ideas to get you started:
+- **Now:** RAG and agentic workflows on Amazon Bedrock and Databricks, with the evaluation, tracing and cost controls that keep them reliable after launch
+- **Before:** six years of data engineering on AWS: PySpark, Airflow, Redshift, dimensional modeling, migrations and reconciliation
+- **Certified:** AWS Certified Generative AI Developer – Professional, Databricks Certified Generative AI Engineer Associate
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My client and employer work lives in private repositories. The projects here are ones I built to show how I approach the same problems in the open, on synthetic data.
+
+## Projects
+
+| Project | What it shows |
+| --- | --- |
+| [care-assistant-rag-evals](https://github.com/anithasbokka/care-assistant-rag-evals) | A care-policy RAG assistant with citations, and an eval suite that gates every release in CI |
+
+## Contact
+
+[LinkedIn](https://linkedin.com/in/anithasbokka) · Edison, NJ
